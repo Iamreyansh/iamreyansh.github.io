@@ -1,0 +1,46 @@
+# Iamreyansh: software, mostly on purpose
+
+> A sarcastic, interactive developer portfolio with a playable game and a button that feeds the site to a black hole.
+
+## Projects
+
+- [Keyledge](https://iamreyansh.github.io/keyledge.html): The notch shows what's playing, timers, your next meeting and recent files. The deck is a set of on-screen keys for apps, shortcuts and multi-step actions. The board keeps everything you copy, including the things you'd rather it didn't.
+- [Clipper](https://iamreyansh.github.io/clipper.html): Paste a YouTube, Twitch or Kick link. It finds the moments worth posting, crops them to 9:16, adds word-by-word captions and a hook, and can post them for you. It also clips live streams while they're still live. In the app it goes by SAWPD, because one name is for people with commitment.
+- [Medmate app](https://iamreyansh.github.io/medmate-app.html): Find pharmacies near you, upload a prescription, order, pay and track it, then keep up with your doses. It's a team project and still in development. My corner is mostly the part you touch.
+- [Medmate pharmacy](https://iamreyansh.github.io/medmate-pharmacy.html): The pharmacy gets a console to bill, stock and track orders. The team gets an admin panel. A server sits behind both and remembers everything. It's a team project: a teammate built most of it, and I do screens, reports and the occasional rule on the server.
+- [CarDash](https://iamreyansh.github.io/cardash.html): One screen with a live map, music, weather, air quality, speed and today's trip. Google Maps opens full screen with a small bar on top for home and music. There's a fuel log, a parked car reminder, and your own car drawn on the dashboard, because of course there is.
+- [This website](https://iamreyansh.github.io/this-site.html): One long page where a cloud of tiny 3D balls keeps turning into things, a text box that answers back, my commit history as a game, and one button you were told not to press. You pressed it, didn't you.
+
+## Questions
+
+### Who made this website?
+
+Iamreyansh, a software developer who makes desktop, Android and web apps. Mostly on purpose.
+
+### What has Iamreyansh built?
+
+Keyledge, Clipper and CarDash, plus part of Medmate with a team. And this website, which counts because I said so.
+
+### What is Keyledge?
+
+A free, open-source Windows app that adds a notch, a deck of on-screen shortcut keys and a clipboard board to your desktop. There is an experimental Mac version, for people who already had a notch.
+
+### What is CarDash?
+
+A free, open-source, CarPlay-style home screen for Android car displays. It is about 150 KB, needs Android 5.0 or newer, and has no account, ads or tracking. It is an early test version.
+
+### What is Clipper?
+
+An open-source tool that turns long YouTube, Twitch or Kick videos into captioned vertical clips. You bring your own AI key. It is based on PeakCut.
+
+### What happens if you press the button?
+
+A black hole eats the whole website. Ctrl+Z, or the Undo button on a phone, brings it back slightly wrong. You were told not to.
+
+### How was this portfolio made?
+
+Plain HTML, CSS, JavaScript and WebGL, no framework, with Claude doing much of the typing. The 3D shapes are one cloud of up to 30,000 balls.
+
+### Can I work with you?
+
+Yes. Collabs, projects, strange ideas. There is a form, and it has opinions.

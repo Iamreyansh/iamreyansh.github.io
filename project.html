@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
 <title>How I built it, kinda</title>
 <meta property="og:type" content="website"><meta property="og:title" content="How I built it, kinda"><meta property="og:description" content="I make software. Mostly on purpose. Contains one button you should not press."><meta property="og:image" content="https://iamreyansh.github.io/preview.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="A cartoon portrait made of 3D balls above the words: I make software. Mostly on purpose."><meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -26,7 +27,7 @@ ${p.shots?.length?`<section class="w shots">${p.shots.map(s=>`<img src="${s.src}
 <section class="two w" data-n="Group therapy"><h2>Things that fought back</h2>${steps(p.fights)}</section></div>
 <section class="two w" data-n="Blame list"><h2>Built with, blamed on</h2><ul class="stack">${p.stack.map(([a,b])=>`<li><b>${a}</b><span>${b}</span></li>`).join('')}</ul></section>
 <section class="two w" data-n="Is it done? Define done" style="padding-top:0"><h2>So, does it work?</h2><p class="lead" style="max-width:32ch">${p.now}</p></section>
-<a class="next w dark" href="project.html?p=${n.id}" data-n="There's more, sorry">Next, if you have nothing better to do<strong>${n.name}</strong></a>`;
+<a class="next w dark" href="${n.id}.html" data-n="There's more, sorry">Next, if you have nothing better to do<strong>${n.name}</strong></a>`;
 }
 </script>
 <script src="art.js"></script><script>mountArt(document)</script>

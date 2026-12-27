@@ -1,7 +1,8 @@
 // One entry per project. Add another and it shows up on the home page and gets its own page.
+// seo: what it is in plain words, for search results
 // Later, for screenshots: shots:[{src:"shots/one.png",alt:"What it shows"}]
 window.PROJECTS=[
-{id:"keyledge",name:"Keyledge",art:"notch",shape:"notch",color:"#ff8a5c",text:"#0a0a0c",tag:"People begged Apple to remove the notch. I installed one on Windows.",
+{id:"keyledge",seo:"a notch, key deck and clipboard board for Windows",name:"Keyledge",art:"notch",shape:"notch",color:"#ff8a5c",text:"#0a0a0c",tag:"People begged Apple to remove the notch. I installed one on Windows.",
  lead:"A notch, a deck of keys and a sticky board for a desktop that was doing fine without them.",
  what:"The notch shows what's playing, timers, your next meeting and recent files. The deck is a set of on-screen keys for apps, shortcuts and multi-step actions. The board keeps everything you copy, including the things you'd rather it didn't.",
  links:[["The code","https://github.com/Iamreyansh/keyledge"],["Download it, brave one","https://github.com/Iamreyansh/keyledge/releases"]],
@@ -17,7 +18,7 @@ window.PROJECTS=[
   ["App icons can't agree on a size","Some are full squares, some are tiny shapes in a sea of nothing. So there's code that crops them and gives each the same visual weight. You will never notice. That's the point. I'm fine."]],
  stack:[["Rust","For the parts that must not crash, and for telling people it's Rust"],["Tauri 2","Like Electron, but it went to therapy"],["HTML, CSS, JavaScript","No framework. No build step. No regrets yet"],["GitHub Actions","Owns more Macs than I do"]],
  now:"Early, and it says so. It runs on Windows 11. Second monitors, high refresh rates and leaving it on for days still need testing, so if you own two monitors, congratulations, you're QA."},
-{id:"clipper",name:"Clipper",art:"words",shape:"phone",color:"#1f3bff",text:"#ffffff",tag:"Watches four-hour streams so that nobody has to, including the streamer.",
+{id:"clipper",seo:"turn long videos and streams into captioned vertical clips",name:"Clipper",art:"words",shape:"phone",color:"#1f3bff",text:"#ffffff",tag:"Watches four-hour streams so that nobody has to, including the streamer.",
  lead:"Long videos go in. Captioned vertical clips come out. Attention spans were harmed.",
  what:"Paste a YouTube, Twitch or Kick link. It finds the moments worth posting, crops them to 9:16, adds word-by-word captions and a hook, and can post them for you. It also clips live streams while they're still live. In the app it goes by SAWPD, because one name is for people with commitment.",
  links:[["The code","https://github.com/Iamreyansh/Clipper"]],
@@ -33,7 +34,7 @@ window.PROJECTS=[
   ["Ten videos from one person","Everyone gets their own queue and the queues take turns, so one enthusiast can't hold everybody hostage. If only airports worked like this."]],
  stack:[["Python and FastAPI","The engine. Fast is right there in the name, so it must be true"],["ffmpeg","Does all the real work, gets thanked by no one. Thank you, ffmpeg"],["yt-dlp","Fetches the video. Updated constantly, for reasons"],["Your own AI key","Gemini, OpenAI, Claude, a local model, whatever. My wallet has left the chat"]],
  now:"Working, and still being fiddled with. No AI key, no clips: it won't even pretend. Clip things you made or have permission to use, please. I'm sarcastic, not a lawyer."},
-{id:"medmate-app",name:"Medmate app",art:"doses",shape:"meds",color:"#35d07f",text:"#0a0a0c",tag:"Medicine from a pharmacy nearby, so you can be ill without putting on trousers.",
+{id:"medmate-app",seo:"a React Native app for ordering medicine nearby",name:"Medmate app",art:"doses",shape:"meds",color:"#35d07f",text:"#0a0a0c",tag:"Medicine from a pharmacy nearby, so you can be ill without putting on trousers.",
  lead:"A pharmacy in your phone. For once, an app you open because you actually need something.",
  what:"Find pharmacies near you, upload a prescription, order, pay and track it, then keep up with your doses. It's a team project and still in development. My corner is mostly the part you touch.",
  links:[["My GitHub","https://github.com/Iamreyansh"]],
@@ -49,7 +50,7 @@ window.PROJECTS=[
   ["One stray space","A single space character logged an error every time Home loaded. One. Space. I have never felt so seen by a bug."]],
  stack:[["React Native and Expo","One codebase, two phones, three opinions"],["TypeScript","For arguing with myself in advance"],["NativeWind","Tailwind, but it moved into a phone"],["Nx and pnpm","Keeps the apps in one repo and mostly out of each other's hair"]],
  now:"In development, and I'm in it right now, allegedly. If this page is up to date, I'm not working on it."},
-{id:"medmate-pharmacy",name:"Medmate pharmacy",art:"till",shape:"shop",color:"#f6ecd9",text:"#0a0a0c",tag:"Everything behind the counter, including the part where someone has to do the maths.",
+{id:"medmate-pharmacy",seo:"pharmacy billing, stock and admin software",name:"Medmate pharmacy",art:"till",shape:"shop",color:"#f6ecd9",text:"#0a0a0c",tag:"Everything behind the counter, including the part where someone has to do the maths.",
  lead:"Billing, stock, prescriptions and reports. The glamorous side of medicine.",
  what:"The pharmacy gets a console to bill, stock and track orders. The team gets an admin panel. A server sits behind both and remembers everything. It's a team project: a teammate built most of it, and I do screens, reports and the occasional rule on the server.",
  links:[["My GitHub","https://github.com/Iamreyansh"]],
@@ -65,7 +66,7 @@ window.PROJECTS=[
   ["You can't pay back more than you owe","Someone had to tell the software that. It was me."]],
  stack:[["Java 21 and Spring Boot","The server. Verbose, dependable, wears a tie"],["React and TypeScript","The console and the admin panel"],["PostgreSQL","Remembers everything, forgives nothing"],["Tailwind and Vite","So the screens look good and arrive quickly"],["GitHub Actions","Checks every change and has rejected me personally"]],
  now:"In development, with actual teammates who can see this page. Hi. I'm working. This is research."},
-{id:"cardash",name:"CarDash",art:"drive",shape:"car",color:"#ff4b3e",text:"#0a0a0c",tag:"CarPlay, for the car display that came with four fonts and a login screen.",
+{id:"cardash",seo:"a small CarPlay-style home screen for Android car displays",name:"CarDash",art:"drive",shape:"car",color:"#ff4b3e",text:"#0a0a0c",tag:"CarPlay, for the car display that came with four fonts and a login screen.",
  lead:"A home screen for Android car displays. Small, fast, and it doesn't want your email.",
  what:"One screen with a live map, music, weather, air quality, speed and today's trip. Google Maps opens full screen with a small bar on top for home and music. There's a fuel log, a parked car reminder, and your own car drawn on the dashboard, because of course there is.",
  links:[["The code","https://github.com/Iamreyansh/cardash"],["Download it, park first","https://github.com/Iamreyansh/cardash/releases"]],
@@ -81,7 +82,7 @@ window.PROJECTS=[
   ["Screens come in every shape","Wide, square, upright, and some that are basically a ruler. Every size is worked out from the display, and the very wide ones get a third column to feel special."]],
  stack:[["Java","Plain. Works on Android 5, which is from 2014 and still in your dashboard"],["OpenStreetMap","The map on the dashboard, made by very patient strangers"],["Open-Meteo","Weather and air quality, without asking who you are"],["No frameworks","This is becoming a personality trait"]],
  now:"It's an early test version. It has been checked on emulators, which are famously not cars. If you have an Android car display and a sense of adventure, install it while parked and tell me what broke."},
-{id:"this-site",name:"This website",art:"inception",shape:"site",color:"#0a0a0c",text:"#ffffff",tag:"You are already in it. This is the part where it talks about itself.",
+{id:"this-site",seo:"how a portfolio with a black hole button was built",name:"This website",art:"inception",shape:"site",color:"#0a0a0c",text:"#ffffff",tag:"You are already in it. This is the part where it talks about itself.",
  lead:"A portfolio with a project page about the portfolio. I ran out of projects, not confidence.",
  what:"One long page where a cloud of tiny 3D balls keeps turning into things, a text box that answers back, my commit history as a game, and one button you were told not to press. You pressed it, didn't you.",
  links:[["The code","https://github.com/Iamreyansh/iamreyansh.github.io"],["Go back and press the button","index.html#press"]],
@@ -95,6 +96,6 @@ window.PROJECTS=[
  fights:[["The black hole had to be correct","Light really does bend around it, one ray at a time, up to 90 steps each. Nobody asked for this. It's a joke about a button."],
   ["Headlines didn't want to be eaten","The moment the words came loose, the lines rearranged themselves. So now every line break is nailed down before the violence starts."],
   ["The cookie banner covered the button","My fake cookie banner, for my zero cookies, blocked the only thing worth clicking. A very accurate parody, by accident."]],
- stack:[["HTML, CSS, JavaScript","The original three. No build step, no regrets, some semicolons"],["WebGL","For the balls and the black hole. Your fan may have opinions"],["GitHub Pages and Actions","Hosts it for free and publishes my posts while I sleep"],["Claude","Typed most of it. Would like you to know the jokes were a group effort"]],
+ stack:[["HTML, CSS, JavaScript","The original three. No framework, no regrets, some semicolons"],["WebGL","For the balls and the black hole. Your fan may have opinions"],["GitHub Pages and Actions","Hosts it for free and publishes my posts while I sleep"],["Claude","Typed most of it. Would like you to know the jokes were a group effort"]],
  now:"You're looking at it, so apparently yes. It's finished in the way a website is ever finished, which is that I've stopped touching it since this morning."}
 ];

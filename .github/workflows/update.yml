@@ -29,8 +29,10 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ github.token }}
       - if: ${{ !cancelled() }}
+        run: node tools/pages.mjs
+      - if: ${{ !cancelled() }}
         run: |
-          git add data
+          git add -A
           git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
