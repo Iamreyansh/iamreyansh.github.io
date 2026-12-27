@@ -83,7 +83,7 @@ $('deal').oninput=judge;judge();
 $('deal').onsubmit=e=>{e.preventDefault();const what=$('what').value.trim();if(!what){say($('how'),'You forgot the idea. Bit of an important part.');$('what').focus();return}
  const who=$('who').value.trim()||'Someone mysterious',title=`${who} wants ${kind()[2]}`,body=`${what}\n\nPay: ${PAY[$('pay').value]}\nDeadline: ${WHEN[$('when').value]}\nFrom: ${who}`,q=encodeURIComponent;
  const u=mail?`mailto:${mail}?subject=${q(title)}&body=${q(body)}`:`https://github.com/${CONTACT.github}/issues/new?title=${q(title)}&body=${q(body)}`;window.__sent=u;
- if(mail)location.href=u;else window.open(u,'_blank','noopener');say($('how'),'Opened. One more click on your side and it becomes my problem.')};
+ if(mail)location.href=u;else window.open(u,'_blank','noopener');say($('how'),mail?`Your email app should be open. If it is sulking, write to ${mail} like it is 2009.`:'Opened. One more click on your side and it becomes my problem.')};
 }
 </script>
 </body>

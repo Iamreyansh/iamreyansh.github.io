@@ -6,4 +6,4 @@ Plain HTML, CSS and JavaScript. Open `index.html` to see it.
 - **Entries that stay put:** `data/pinned.js` holds the ones added by hand, such as Medmate. Edit or delete them there.
 - **Visitor number:** `fans.js` counts each browser once using the free Abacus service.
 - **Add a project:** add an entry to `data/projects.js`. `shape` is one of the drawings in `swarm.js`, `art` one in `art.js`. Screenshots go in `shots`.
-- **Get work messages by email:** put your address in `data/contact.js`. While it is empty, the form opens a public GitHub issue.
+- **Work messages:** they go to the address in `data/contact.js`. If it is empty, the form opens a public GitHub issue instead.
