@@ -28,7 +28,11 @@ window.ART={
  till(c,w,h,t,m){bg(c,w,h,'#f6ecd9','#e9b872');const u=h/100,W=Math.min(w*.62,h*.95),x=w/2-W/2+(m.x-.5)*u*6,L=[['Paracetamol','a classic'],['Vitamin D','go outside'],['Plasters','x 400'],['Cough syrup','bless you'],['Patience','out of stock'],['Bag','five rupees, obviously']],k=t*1.1%(L.length+4),H=u*(16+Math.min(L.length,k)*11.5);
   c.save();c.beginPath();c.rect(0,u*17,w,h);c.clip();c.fillStyle='#fff';c.beginPath();c.moveTo(x,u*10);c.lineTo(x+W,u*10);c.lineTo(x+W,u*12+H);for(let i=0;i<14;i++)c.lineTo(x+W-W*(i+.5)/14,u*(i%2?12:15)+H);c.lineTo(x,u*12+H);c.fill();
   c.fillStyle='#0a0a0c';const f=Math.min(u*6,W*.062);L.forEach(([a,b],i)=>{const y=u*12+H-u*(5+(Math.min(L.length,k)-i-1)*11.5);if(i>k||y<u*17)return;c.font=`700 ${f}px ${F}`;c.textAlign='left';c.fillText(a,x+W*.07,y);c.font=`400 ${f}px ${F}`;c.textAlign='right';c.fillText(b,x+W*.93,y)});c.restore();
-  c.fillStyle='#0a0a0c';rr(c,w/2-W*.62+(m.x-.5)*u*6,u*7,W*1.24,u*12,u*4);c.fillStyle=k<L.length&&t*6%2<1?'#d4ff3a':'#3b3b45';rr(c,w/2+W*.5+(m.x-.5)*u*6,u*11,u*4,u*4,u*2)}
+  c.fillStyle='#0a0a0c';rr(c,w/2-W*.62+(m.x-.5)*u*6,u*7,W*1.24,u*12,u*4);c.fillStyle=k<L.length&&t*6%2<1?'#d4ff3a':'#3b3b45';rr(c,w/2+W*.5+(m.x-.5)*u*6,u*11,u*4,u*4,u*2)},
+ // a browser, in a browser, in a browser
+ inception(c,w,h,t,m){bg(c,w,h,'#0a0a0c','#26262e');const P=['#d4ff3a','#ff5a2b','#1f3bff','#ff8fd0','#ffd23f'],k=t*.35%1,b=Math.floor(t*.35),q=.6;c.save();c.translate(w/2,h/2);
+  for(let i=-2;i<9;i++){const s=q**(i-k),W=w*.86*s,H=h*.84*s,a=S(t*.5+i*.5)*.05;c.save();c.translate((m.x-.5)*w*.12*(1-s),(m.y-.5)*h*.1*(1-s));c.rotate(a*(s<1?1-s:0));c.fillStyle=P[((i+b)%5+5)%5];rr(c,-W/2,-H/2,W,H,Math.min(W,H)*.06);
+   c.fillStyle='#0a0a0c';for(let j=0;j<3;j++){c.beginPath();c.arc(-W/2+H*(.06+j*.055),-H/2+H*.06,H*.018,0,TAU);c.fill()}c.globalAlpha=.16;rr(c,-W/2+H*.25,-H/2+H*.035,W-H*.32,H*.05,H*.025);c.restore()}c.restore()}
 };
 const M={x:.5,y:.4,cx:null,cy:0},list=[],calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
 addEventListener('pointermove',e=>{M.cx=e.clientX;M.cy=e.clientY},{passive:true});

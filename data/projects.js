@@ -64,5 +64,21 @@ window.PROJECTS=[
   ["The logo that wasn't in the middle","It took a whole pull request to centre a logo. Yes, in this decade. No, I don't want to talk about it."],
   ["You can't pay back more than you owe","Someone had to tell the software that. It was me."]],
  stack:[["Java 21 and Spring Boot","The server. Verbose, dependable, wears a tie"],["React and TypeScript","The console and the admin panel"],["PostgreSQL","Remembers everything, forgives nothing"],["Tailwind and Vite","So the screens look good and arrive quickly"],["GitHub Actions","Checks every change and has rejected me personally"]],
- now:"In development, with actual teammates who can see this page. Hi. I'm working. This is research."}
+ now:"In development, with actual teammates who can see this page. Hi. I'm working. This is research."},
+{id:"this-site",name:"This website",art:"inception",shape:"site",color:"#0a0a0c",text:"#ffffff",tag:"You are already in it. This is the part where it talks about itself.",
+ lead:"A portfolio whose fifth project is the portfolio. I ran out of projects, not confidence.",
+ what:"One long page where a cloud of tiny 3D balls keeps turning into things, a text box that answers back, my commit history as a game, and one button you were told not to press. You pressed it, didn't you.",
+ links:[["The code","https://github.com/Iamreyansh/iamreyansh.github.io"],["Go back and press the button","index.html#press"]],
+ facts:[["30,000","balls in the cloud on a computer. 17,000 on a phone, because I'm not a monster"],["0","images. Even my face is code. Especially my face"],["~95 KB","for the whole thing, before the font. Your last cookie banner weighed more"],["0","frameworks. Nothing to update, nothing to blame"]],
+ steps:[["Reject the first few versions","There was a sensible one with a tagline. There was one with a blob. I looked at each of them and said, with love, no."],
+  ["Hire an AI, then argue with it","Claude did the typing. I did the taste, which is mostly saying \"not like that\" until it's like that. We're still on speaking terms."],
+  ["Replace pictures with 30,000 balls","Every shape is drawn flat, chopped into beads and handed to your graphics card. Scroll and they fall apart and become the next thing. Same as my plans."],
+  ["Put my face on it","Version one looked like a mugshot. So it got better lighting, a small smirk and a beard trim. In code. I have never had a cheaper haircut."],
+  ["Build a text box with no intelligence","It isn't AI. It's a list of if-statements with an attitude. It has been wrong before and it felt nothing."],
+  ["Add a button that deletes everything","A black hole eats every word on the page, then the page. Undo brings it all back, except for one thing. It took longer than the contact form. Priorities."]],
+ fights:[["The black hole had to be correct","Light really does bend around it, one ray at a time, up to 90 steps each. Nobody asked for this. It's a joke about a button."],
+  ["Headlines didn't want to be eaten","The moment the words came loose, the lines rearranged themselves. So now every line break is nailed down before the violence starts."],
+  ["The cookie banner covered the button","My fake cookie banner, for my zero cookies, blocked the only thing worth clicking. A very accurate parody, by accident."]],
+ stack:[["HTML, CSS, JavaScript","The original three. No build step, no regrets, some semicolons"],["WebGL","For the balls and the black hole. Your fan may have opinions"],["GitHub Pages and Actions","Hosts it for free and publishes my posts while I sleep"],["Claude","Typed most of it. Would like you to know the jokes were a group effort"]],
+ now:"You're looking at it, so apparently yes. It's finished in the way a website is ever finished, which is that I've stopped touching it since this morning."}
 ];
