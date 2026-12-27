@@ -30,7 +30,7 @@ const size=()=>{const w=Math.min(innerWidth*1.45,innerHeight*1.15,1100),px=Math.
 const hole=t=>{H.gulp*=.9;cv.style.display=H.s>.002?'block':'none';cv.style.transform=`translate(${H.x}px,${H.y}px) translate(-50%,-50%) scale(${Math.max(0,H.s+H.gulp)})`;if(gl&&H.s>.002){gl.uniform1f(ut,t);gl.drawArrays(gl.TRIANGLES,0,3)}};
 
 /* everything it can eat */
-const FOOD='h1 .wd,h2 .wd,p.big,.split .pill,.ask form,#ans,#chips button,#board>div,#g,.under span,#plate,#boomsay,.rev li,#deal,footer>*,#notch,#cookie';
+const FOOD='h1 .wd,h2 .wd,p.big,.split .pill,.ask form,#ans,#chips button,#board>div,#g,.under span,#plate,#boomsay,.rev li,#deal,#starit,footer>*,#notch,#cookie';
 let food=[];
 const words=on=>{for(const h of document.querySelectorAll('main h1,main h2')){if(on){h.dataset.was=h.innerHTML;h.innerHTML=h.innerHTML.replace(/(<br>)|([^\s<>]+)/g,(m,br)=>br||`<span>${m}</span>`);
  // pin the line breaks first, or the headline re-wraps the moment its words come loose
