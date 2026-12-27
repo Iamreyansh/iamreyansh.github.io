@@ -1,2 +1,2 @@
-// Written by tools/update.mjs from your GitHub issues.
+// Written by tools/update.mjs
 window.POSTS=[];
