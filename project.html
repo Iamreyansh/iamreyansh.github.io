@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How I built it, kinda</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400..800&display=swap">
+<link rel="stylesheet" href="site.css">
+</head>
+<body class="case">
+<div id="notch"><button aria-expanded="false" aria-label="Menu"><i></i><span></span></button><nav aria-label="Main"><a href="index.html">Home</a><a href="index.html#work">Work, allegedly</a><a href="index.html#now">Up to what</a><a href="index.html#hire">Hire me, I dare you</a></nav></div>
+<main id="m"></main>
+<script src="data/projects.js"></script>
+<script>
+{
+const id=new URLSearchParams(location.search).get('p'),i=Math.max(0,PROJECTS.findIndex(p=>p.id===id)),p=PROJECTS[i],n=PROJECTS[(i+1)%PROJECTS.length];
+document.title=p.name+', kinda explained';
+const steps=l=>`<ol class="steps">${l.map(([h,t])=>`<li><h3>${h}</h3><p>${t}</p></li>`).join('')}</ol>`;
+document.getElementById('m').innerHTML=`
+<header class="w" style="--c:${p.color};--k:${p.text}" data-n="Reading? In this economy?"><h1>${p.name}</h1><div class="intro"><p class="lead">${p.lead}</p><div><p>${p.what}</p><p class="links">${p.links.map(([t,u])=>`<a href="${u}">${t}</a>`).join('')}</p></div></div></header>
+<div class="art"><canvas data-a="${p.art}" aria-hidden="true"></canvas></div>
+<dl class="facts w" data-n="Numbers, so it looks serious">${p.facts.map(([a,b])=>`<div><dt>${a}</dt><dd>${b}</dd></div>`).join('')}</dl>
+${p.shots?.length?`<section class="w shots">${p.shots.map(s=>`<img src="${s.src}" alt="${s.alt}" loading="lazy">`).join('')}</section>`:''}
+<div class="dark"><section class="two w" data-n="Storytime"><h2>How I built it, kinda</h2>${steps(p.steps)}</section>
+<section class="two w" data-n="Group therapy"><h2>Things that fought back</h2>${steps(p.fights)}</section></div>
+<section class="two w" data-n="Blame list"><h2>Built with, blamed on</h2><ul class="stack">${p.stack.map(([a,b])=>`<li><b>${a}</b><span>${b}</span></li>`).join('')}</ul></section>
+<section class="two w" data-n="Is it done? Define done" style="padding-top:0"><h2>So, does it work?</h2><p class="lead" style="max-width:32ch">${p.now}</p></section>
+<a class="next w dark" href="project.html?p=${n.id}" data-n="There's more, sorry">Next, if you have nothing better to do<strong>${n.name}</strong></a>`;
+}
+</script>
+<script src="art.js"></script><script>mountArt(document)</script>
+</body>
+</html>

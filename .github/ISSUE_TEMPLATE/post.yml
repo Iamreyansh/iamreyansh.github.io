@@ -1,0 +1,16 @@
+name: Post an update
+description: Shows up on the website in about a minute. Edit it to change the post, close it to remove the post.
+body:
+  - type: dropdown
+    id: type
+    attributes:
+      label: Where does it go?
+      options: ["Working on", "Up next", "Actually finished"]
+    validations: { required: true }
+  - type: textarea
+    id: text
+    attributes: { label: The details, description: "A sentence or two. Sarcasm is encouraged." }
+    validations: { required: true }
+  - type: input
+    id: link
+    attributes: { label: Link, placeholder: "https://" }
