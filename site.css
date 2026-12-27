@@ -53,7 +53,8 @@ button{font:inherit;cursor:pointer}
 #deal .pill{background:var(--lime);color:var(--ink);font:inherit;font-weight:600;cursor:pointer}#deal .small{color:#a9a9b4;font-size:15px;margin-top:14px}
 #end{display:grid;grid-template-rows:minmax(0,1fr) auto;padding-bottom:22px!important}#end .slot{height:78svh;aspect-ratio:auto;max-height:none}
 footer{display:flex;flex-wrap:wrap;gap:10px 32px;justify-content:space-between;font-size:16px}
-@media(min-width:861px){#top .slot{position:absolute;right:3vw;top:44px;width:44vw;height:60svh}#top>:last-child{grid-row:2}}
+#top{text-align:center}#top h1{margin-left:0}.ask{grid-template-columns:minmax(0,680px);justify-content:center}.ask input{min-width:0}.chips{justify-content:center}#ans{text-wrap:balance;min-height:2.5em;display:grid;align-items:center}
+@media(min-width:861px){#top{gap:38px}#top h1{font-size:min(5.7vw,13svh)}#top h1 br{display:none}#top .ask{margin-top:clamp(20px,3.4svh,40px)}}
 @media(max-width:860px){#top{gap:26px!important}.split{grid-template-columns:minmax(0,1fr);align-content:start;min-height:0!important}.split.flip>.slot{order:0}.slot{max-height:46svh}.ask,#deal,#board{grid-template-columns:minmax(0,1fr)}.head{grid-template-columns:minmax(0,1fr)}.head .slot{order:-1;max-height:36svh}#top .slot{max-height:none}.ask form button{padding:0 18px}#verdict{min-height:2.6em}#deal,#board>div{border-radius:26px}}
 
 /* the button, and what it does */
